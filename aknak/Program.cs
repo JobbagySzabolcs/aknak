@@ -22,6 +22,17 @@
                 sorok = Convert.ToInt32(Console.ReadLine());
             }
             while (sorok < 5 || sorok > 20);
+
+            int mezok = oszlopok * sorok;
+            int felsohatar = Convert.ToInt32(Math.Floor((mezok * 0.1))); // mezok szamanak 10%-a, lefele kerekitve
+
+            int aknak = 0;
+            do
+            {
+                Console.Write($"Aknák száma (1-{felsohatar}): ");
+                aknak= Convert.ToInt32(Console.ReadLine());
+            }
+            while (aknak<1 || aknak>felsohatar);
         }
     }
 }
