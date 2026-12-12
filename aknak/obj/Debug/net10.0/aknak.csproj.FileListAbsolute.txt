@@ -1,0 +1,17 @@
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.GeneratedMSBuildEditorConfig.editorconfig
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.AssemblyInfoInputs.cache
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.AssemblyInfo.cs
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.csproj.CoreCompileInputs.cache
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.sourcelink.json
+D:\tanulas_11\aknak\aknak\bin\Debug\net10.0\aknak.exe
+D:\tanulas_11\aknak\aknak\bin\Debug\net10.0\aknak.deps.json
+D:\tanulas_11\aknak\aknak\bin\Debug\net10.0\aknak.runtimeconfig.json
+D:\tanulas_11\aknak\aknak\bin\Debug\net10.0\aknak.runtimeconfig.dev.json
+D:\tanulas_11\aknak\aknak\bin\Debug\net10.0\aknak.dll
+D:\tanulas_11\aknak\aknak\bin\Debug\net10.0\aknak.pdb
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.dll
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\refint\aknak.dll
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.pdb
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.genruntimeconfig.cache
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\ref\aknak.dll
+D:\tanulas_11\aknak\aknak\obj\Debug\net10.0\aknak.csproj.Up2Date
