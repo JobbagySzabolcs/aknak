@@ -51,7 +51,6 @@
             while (db!=aknak);
             
 
-
             for ( int s = 0; s < sorok; s++)
             {
                 for (int o = 0; o < oszlopok; o++)
@@ -112,7 +111,6 @@
                 int lovesSora = 0;
                 while (true)
                 {
-
                     Console.Write($"Lövés sora (1-{sorok}): ");
                     string x = Console.ReadLine();
                     if (x == "exit")
@@ -159,8 +157,70 @@
                 {
                     Console.WriteLine("Nem talált");
                     terkep[lovesSora, lovesOszlop] = 3;
-                    
-
+                    //Észak
+                    if (lovesSora - 1 >= 0)
+                    {
+                        if (terkep[lovesSora - 1, lovesOszlop] == 1)
+                        {
+                            Console.WriteLine("Akna északra");
+                        }
+                    }
+                    //Dél
+                    if (lovesSora + 1 < sorok)
+                    {
+                        if (terkep[lovesSora + 1, lovesOszlop] == 1)
+                        {
+                            Console.WriteLine("Akna délre");
+                        }
+                    }
+                    //Nyugat
+                    if (lovesOszlop - 1 >= 0)
+                    {
+                        if (terkep[lovesSora, lovesOszlop-1] == 1)
+                        {
+                            Console.WriteLine("Akna nyugatra");
+                        }
+                    }
+                    //Kelet
+                    if ( lovesOszlop+1 < oszlopok)
+                    {
+                        if (terkep[lovesSora,lovesOszlop+1]  == 1)
+                        {
+                            Console.WriteLine("Akna keletre");
+                        }
+                    }
+                    //Észak-Nyugat
+                    if (lovesSora-1>=0 && lovesOszlop - 1 >= 0)
+                    {
+                        if(terkep[lovesSora-1, lovesOszlop - 1] == 1)
+                        {
+                            Console.WriteLine("Akna Északnyugatra");
+                        }
+                    }
+                    //Észak-Kelet
+                    if(lovesSora - 1 >= 0 && lovesOszlop + 1 < oszlopok)
+                    {
+                        if (terkep[lovesSora - 1, lovesOszlop + 1] == 1)
+                        {
+                            Console.WriteLine("Akna Északkeletre");
+                        }
+                    }
+                    //Dél-Nyugat
+                    if(lovesSora + 1 < sorok && lovesOszlop - 1 >= 0)
+                    {
+                        if (terkep[lovesSora + 1, lovesOszlop-1] == 1)
+                        {
+                            Console.WriteLine("Akna Délnyugatra");
+                        }
+                    }
+                    //Dél-Kelet
+                    if(lovesSora + 1 < sorok && lovesOszlop + 1 <oszlopok)
+                    {
+                        if (terkep[lovesSora + 1, lovesOszlop + 1] == 1)
+                        {
+                            Console.WriteLine("Akna Délkeletre");
+                        }
+                    }
                 }
                 else if (mezo == 1)
                 {
@@ -175,7 +235,7 @@
                 }
                 else if (mezo == 3)
                 {
-                    Console.WriteLine("Nem talált");
+                    Console.WriteLine("Nem talált. Már lőtt ide");
                 }
             }
             while (talalatok!=aknak);
