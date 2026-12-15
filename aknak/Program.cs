@@ -49,18 +49,7 @@
                 }
             }
             while (db!=aknak);
-            
 
-            for ( int s = 0; s < sorok; s++)
-            {
-                for (int o = 0; o < oszlopok; o++)
-                {
-                    Console.Write(terkep[s,o]);
-                }
-                Console.WriteLine();
-            }
-
-            
             int osszesloves = 0;
             int talalatok = 0;
             do
@@ -152,6 +141,7 @@
                     
                 }
                 osszesloves++;
+                
                 int mezo = terkep[lovesSora, lovesOszlop];
                 if (mezo == 0)
                 {
@@ -237,6 +227,7 @@
                 {
                     Console.WriteLine("Nem talált. Már lőtt ide");
                 }
+                Console.WriteLine($"Lövések: {osszesloves}  |  Megmaradt aknák: {aknak - talalatok}  |  Hatékonyság: {100 * talalatok / osszesloves}%");
             }
             while (talalatok!=aknak);
             Console.WriteLine("Győzelem");

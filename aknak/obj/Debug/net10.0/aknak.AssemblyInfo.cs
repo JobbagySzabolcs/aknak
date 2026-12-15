@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("aknak")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fcdb59c5a908ecd8d5c2e993c7bea2ec639f2c5b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bf134792ef8fc60d9bb11dab4343565d0a841da3")]
 [assembly: System.Reflection.AssemblyProductAttribute("aknak")]
 [assembly: System.Reflection.AssemblyTitleAttribute("aknak")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
