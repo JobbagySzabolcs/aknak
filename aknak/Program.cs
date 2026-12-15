@@ -60,7 +60,129 @@
                 }
                 Console.WriteLine();
             }
+
             
+            int osszesloves = 0;
+            int talalatok = 0;
+            do
+            {
+                int lovesOszlop = 0;
+                while (true)
+                {
+                    Console.Write($"Lövés oszlopa (1-{oszlopok}): ");
+                    string x = Console.ReadLine();
+                    if (x == "exit")
+                    {
+                        Console.WriteLine("Kilépett a játékból.");
+                        return;
+
+                    }
+                    if (x == "map")
+                    {
+                        for (int s = 0; s < sorok; s++)
+                        {
+                            for (int o = 0; o < oszlopok; o++)
+                            {
+                                if (terkep[s, o] == 0 || terkep[s, o] == 1)
+                                {
+                                    Console.Write(".");
+                                }
+                                if (terkep[s, o] == 2)
+                                {
+                                    Console.Write("X");
+                                }
+                                if (terkep[s, o] == 3)
+                                {
+                                    Console.Write("o");
+                                }
+                            }
+                            Console.WriteLine();
+
+                        }
+                        continue;
+                    }
+                    lovesOszlop = Convert.ToInt32(x);
+                    if (lovesOszlop >= 1 && lovesOszlop <= oszlopok)
+                    {
+                        lovesOszlop--;
+                        break;
+                    }
+                }
+
+                int lovesSora = 0;
+                while (true)
+                {
+
+                    Console.Write($"Lövés sora (1-{sorok}): ");
+                    string x = Console.ReadLine();
+                    if (x == "exit")
+                    {
+                        Console.WriteLine("Kilépett a játékból.");
+                        return;
+                    }
+                    if (x == "map")
+                    {
+
+                        for (int s = 0; s < sorok; s++)
+                        {
+                            for (int o = 0; o < oszlopok; o++)
+                            {
+                                if (terkep[s,o]==0 || terkep[s, o] == 1)
+                                {
+                                    Console.Write(".");
+                                }
+                                if (terkep[s, o] == 2)
+                                {
+                                    Console.Write("X");
+                                }
+                                if (terkep[s, o] == 3)
+                                {
+                                    Console.Write("o");
+                                }
+                            }
+                            Console.WriteLine();
+
+                        }
+                        continue;
+                    }
+                    lovesSora = Convert.ToInt32(x);
+                    if ( lovesSora >= 1 && lovesSora <= sorok)
+                    {
+                        lovesSora--;
+                        break;
+                    }
+                    
+                }
+                osszesloves++;
+                int mezo = terkep[lovesSora, lovesOszlop];
+                if (mezo == 0)
+                {
+                    Console.WriteLine("Nem talált");
+                    terkep[lovesSora, lovesOszlop] = 3;
+                    
+
+                }
+                else if (mezo == 1)
+                {
+                    Console.WriteLine("Találat! Az akna semlegesítve.");
+                    terkep[lovesSora, lovesOszlop] = 2;
+                    talalatok++;
+                }
+                else if(mezo== 2)
+                {
+                    Console.WriteLine("Ezt az aknát már eltalálta!");
+
+                }
+                else if (mezo == 3)
+                {
+                    Console.WriteLine("Nem talált");
+                }
+            }
+            while (talalatok!=aknak);
+            Console.WriteLine("Győzelem");
+
+
+
         }
     }
 }
